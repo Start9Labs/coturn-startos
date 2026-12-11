@@ -40,7 +40,7 @@ export const staticConfPath = `${dataDir}/turnserver-static.conf`
 export const staticUsername = 'startos'
 
 export const coturnMounts = sdk.Mounts.of().mountVolume({
-  volumeId: 'main',
+  volume: sdk.volumes.main,
   subpath: null,
   mountpoint: dataDir,
   readonly: false,
